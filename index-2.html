@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — FinGen</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: #f8fafc;
+      color: #1e293b;
+      line-height: 1.7;
+    }
+
+    header {
+      background: linear-gradient(135deg, #0c2340 0%, #042f2e 100%);
+      padding: 48px 24px 40px;
+      text-align: center;
+    }
+
+    .logo {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 64px;
+      height: 64px;
+      background: rgba(15,148,136,0.25);
+      border-radius: 20px;
+      border: 2px solid rgba(110,231,183,0.4);
+      margin-bottom: 16px;
+    }
+
+    .logo span {
+      font-size: 28px;
+      font-weight: 800;
+      color: #6ee7b7;
+      letter-spacing: -1px;
+    }
+
+    header h1 {
+      font-size: 28px;
+      font-weight: 800;
+      color: #ffffff;
+      margin-bottom: 6px;
+    }
+
+    header h1 span { color: #6ee7b7; }
+
+    header p {
+      color: rgba(255,255,255,0.6);
+      font-size: 15px;
+    }
+
+    .badge {
+      display: inline-block;
+      margin-top: 16px;
+      background: rgba(15,148,136,0.3);
+      border: 1px solid rgba(110,231,183,0.3);
+      color: #6ee7b7;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 6px 16px;
+      border-radius: 100px;
+      letter-spacing: 0.5px;
+    }
+
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 48px 24px 80px;
+    }
+
+    .highlight-box {
+      background: #f0fdfa;
+      border: 1px solid #99f6e4;
+      border-left: 4px solid #0f9488;
+      border-radius: 12px;
+      padding: 20px 24px;
+      margin-bottom: 40px;
+    }
+
+    .highlight-box p {
+      color: #134e4a;
+      font-size: 15px;
+      font-weight: 500;
+    }
+
+    .highlight-box strong { color: #0f9488; }
+
+    section { margin-bottom: 40px; }
+
+    h2 {
+      font-size: 20px;
+      font-weight: 700;
+      color: #0f9488;
+      margin-bottom: 14px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid #e2e8f0;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    h2 .num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 28px;
+      height: 28px;
+      background: #0f9488;
+      color: white;
+      border-radius: 50%;
+      font-size: 13px;
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+
+    p { margin-bottom: 12px; color: #334155; font-size: 15px; }
+
+    ul {
+      margin: 8px 0 16px 0;
+      padding-left: 0;
+      list-style: none;
+    }
+
+    ul li {
+      padding: 8px 0 8px 28px;
+      position: relative;
+      color: #334155;
+      font-size: 15px;
+      border-bottom: 1px solid #f1f5f9;
+    }
+
+    ul li:last-child { border-bottom: none; }
+
+    ul li::before {
+      content: '✓';
+      position: absolute;
+      left: 0;
+      color: #0f9488;
+      font-weight: 700;
+    }
+
+    .not-collected li::before { content: '✗'; color: #ef4444; }
+
+    .card {
+      background: white;
+      border: 1px solid #e2e8f0;
+      border-radius: 12px;
+      padding: 20px 24px;
+      margin-bottom: 12px;
+    }
+
+    .card h3 {
+      font-size: 15px;
+      font-weight: 700;
+      color: #1e293b;
+      margin-bottom: 6px;
+    }
+
+    .card p { margin-bottom: 0; font-size: 14px; color: #64748b; }
+
+    .permission-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+      background: white;
+      border: 1px solid #e2e8f0;
+      border-radius: 12px;
+      padding: 16px 20px;
+      margin-bottom: 10px;
+    }
+
+    .permission-icon {
+      width: 40px;
+      height: 40px;
+      background: #f0fdfa;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 20px;
+      flex-shrink: 0;
+    }
+
+    .permission-info h3 {
+      font-size: 14px;
+      font-weight: 700;
+      color: #1e293b;
+      margin-bottom: 3px;
+    }
+
+    .permission-info p {
+      font-size: 13px;
+      color: #64748b;
+      margin: 0;
+    }
+
+    .contact-box {
+      background: linear-gradient(135deg, #0c2340 0%, #042f2e 100%);
+      border-radius: 16px;
+      padding: 28px 32px;
+      text-align: center;
+    }
+
+    .contact-box h3 {
+      color: white;
+      font-size: 18px;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+
+    .contact-box p {
+      color: rgba(255,255,255,0.7);
+      font-size: 14px;
+      margin-bottom: 16px;
+    }
+
+    .contact-box a {
+      display: inline-block;
+      background: #0f9488;
+      color: white;
+      text-decoration: none;
+      padding: 12px 28px;
+      border-radius: 100px;
+      font-size: 14px;
+      font-weight: 600;
+      transition: opacity 0.2s;
+    }
+
+    .contact-box a:hover { opacity: 0.85; }
+
+    .meta-row {
+      display: flex;
+      gap: 24px;
+      flex-wrap: wrap;
+      background: white;
+      border: 1px solid #e2e8f0;
+      border-radius: 12px;
+      padding: 16px 20px;
+      margin-bottom: 16px;
+    }
+
+    .meta-item { flex: 1; min-width: 160px; }
+
+    .meta-item label {
+      display: block;
+      font-size: 11px;
+      font-weight: 700;
+      color: #94a3b8;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      margin-bottom: 4px;
+    }
+
+    .meta-item span {
+      font-size: 14px;
+      font-weight: 600;
+      color: #1e293b;
+    }
+
+    footer {
+      background: #1e293b;
+      text-align: center;
+      padding: 24px;
+      color: rgba(255,255,255,0.4);
+      font-size: 13px;
+    }
+
+    @media (max-width: 600px) {
+      header { padding: 36px 20px 32px; }
+      .container { padding: 32px 20px 60px; }
+      h2 { font-size: 18px; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo"><span>FG</span></div>
+  <h1>Fin<span>Gen</span></h1>
+  <p>AI Money Coach · Privacy Policy</p>
+  <div class="badge">LAST UPDATED: MARCH 2026</div>
+</header>
+
+<div class="container">
+
+  <!-- TL;DR Box -->
+  <div class="highlight-box">
+    <p>
+      <strong>The short version:</strong> FinGen stores all your financial data
+      <strong>100% locally on your device</strong>. We do not collect, transmit,
+      sell, or share your personal or financial information with anyone.
+      No account required. No cloud sync. Your data never leaves your phone.
+    </p>
+  </div>
+
+  <!-- App Info -->
+  <div class="meta-row">
+    <div class="meta-item">
+      <label>App Name</label>
+      <span>FinGen — AI Money Coach</span>
+    </div>
+    <div class="meta-item">
+      <label>Package</label>
+      <span>com.riddhi.spendary</span>
+    </div>
+    <div class="meta-item">
+      <label>Developer</label>
+      <span>Riddhi (Individual Developer)</span>
+    </div>
+    <div class="meta-item">
+      <label>Platform</label>
+      <span>Android</span>
+    </div>
+  </div>
+
+  <!-- 1. Introduction -->
+  <section>
+    <h2><span class="num">1</span> Introduction</h2>
+    <p>
+      This Privacy Policy explains how FinGen ("the App", "we", "our") handles
+      your information. FinGen is a personal finance tracking app developed by
+      Riddhi, an individual developer based in India.
+    </p>
+    <p>
+      By using FinGen, you agree to the practices described in this policy.
+      If you do not agree, please discontinue use of the App.
+    </p>
+  </section>
+
+  <!-- 2. Data We Do NOT Collect -->
+  <section>
+    <h2><span class="num">2</span> Information We Do NOT Collect</h2>
+    <p>FinGen does <strong>not</strong> collect, store, or transmit any of the following:</p>
+    <ul class="not-collected">
+      <li>Your name, email address, or phone number</li>
+      <li>Your financial transactions or account balances</li>
+      <li>Your bank account or payment information</li>
+      <li>Your device location or GPS data</li>
+      <li>Your contacts, camera, or microphone data</li>
+      <li>Your browsing history or app usage patterns</li>
+      <li>Any personally identifiable information (PII)</li>
+      <li>Any data through analytics or advertising SDKs</li>
+    </ul>
+  </section>
+
+  <!-- 3. Data Stored Locally -->
+  <section>
+    <h2><span class="num">3</span> Data Stored Locally on Your Device</h2>
+    <p>
+      FinGen stores the following data <strong>exclusively on your device</strong>
+      using Android's local storage (AsyncStorage). This data is never transmitted
+      to any server or third party.
+    </p>
+
+    <div class="card">
+      <h3>Financial Transactions</h3>
+      <p>Income and expense entries you manually add, including amount, category, date, and optional note.</p>
+    </div>
+    <div class="card">
+      <h3>Financial Profile</h3>
+      <p>Your name, monthly income, and EMI amount entered during onboarding — used only to calculate your financial health score.</p>
+    </div>
+    <div class="card">
+      <h3>App Preferences</h3>
+      <p>Notification preferences, quiet hours settings, and onboarding completion status.</p>
+    </div>
+    <div class="card">
+      <h3>Challenge & Streak Data</h3>
+      <p>XP points, badges earned, daily challenge completions, and streak count.</p>
+    </div>
+    <div class="card">
+      <h3>Calculated Scores</h3>
+      <p>Financial health score, savings rate, EMI load, and monthly summaries — all computed locally on your device.</p>
+    </div>
+
+    <p style="margin-top: 16px; font-style: italic; color: #64748b;">
+      All of the above is stored using <strong>AsyncStorage</strong> on your device only.
+      Uninstalling the app permanently deletes all this data.
+    </p>
+  </section>
+
+  <!-- 4. Permissions -->
+  <section>
+    <h2><span class="num">4</span> App Permissions</h2>
+    <p>FinGen requests only the permissions necessary for its core features:</p>
+
+    <div class="permission-row">
+      <div class="permission-icon">🔔</div>
+      <div class="permission-info">
+        <h3>POST_NOTIFICATIONS</h3>
+        <p>Required to send local reminders (daily nudge, streak alerts, EMI reminders). All notifications are scheduled locally — no push notification server is used.</p>
+      </div>
+    </div>
+
+    <div class="permission-row">
+      <div class="permission-icon">📳</div>
+      <div class="permission-info">
+        <h3>VIBRATE</h3>
+        <p>Used to provide haptic feedback when notifications are delivered.</p>
+      </div>
+    </div>
+
+    <div class="permission-row">
+      <div class="permission-icon">⏰</div>
+      <div class="permission-info">
+        <h3>SCHEDULE_EXACT_ALARM / USE_EXACT_ALARM</h3>
+        <p>Required to schedule local notifications at precise times (e.g., 8:00 PM daily nudge, 9:00 AM challenge reminder).</p>
+      </div>
+    </div>
+
+    <div class="permission-row">
+      <div class="permission-icon">🔄</div>
+      <div class="permission-info">
+        <h3>RECEIVE_BOOT_COMPLETED</h3>
+        <p>Allows the app to reschedule local notifications after a device restart so your reminders continue working.</p>
+      </div>
+    </div>
+
+    <p style="margin-top: 16px;">
+      FinGen does <strong>not</strong> request permissions for camera, microphone,
+      location, contacts, SMS, or any other sensitive system resource.
+    </p>
+  </section>
+
+  <!-- 5. Third-Party SDKs -->
+  <section>
+    <h2><span class="num">5</span> Third-Party SDKs &amp; Libraries</h2>
+    <p>
+      FinGen uses the following open-source libraries. None of these collect,
+      transmit, or share user data:
+    </p>
+
+    <div class="card">
+      <h3>React Native (Meta/Facebook)</h3>
+      <p>Cross-platform mobile framework. Used for building the app interface. Does not collect user data.</p>
+    </div>
+    <div class="card">
+      <h3>AsyncStorage (@react-native-async-storage)</h3>
+      <p>Local key-value storage. All data written by this library stays on your device only.</p>
+    </div>
+    <div class="card">
+      <h3>Notifee (Invertase)</h3>
+      <p>Local notification library. Used only to schedule on-device notifications. No remote messaging or user tracking.</p>
+    </div>
+    <div class="card">
+      <h3>React Native Gesture Handler &amp; Reanimated (Software Mansion)</h3>
+      <p>UI interaction and animation libraries. Used for swipe gestures and smooth animations. No data collection.</p>
+    </div>
+    <div class="card">
+      <h3>React Navigation</h3>
+      <p>Screen navigation library. No data collection or transmission.</p>
+    </div>
+    <div class="card">
+      <h3>React Native SVG</h3>
+      <p>SVG rendering for charts and health score ring. No data collection.</p>
+    </div>
+    <div class="card">
+      <h3>React Native Linear Gradient</h3>
+      <p>Gradient rendering for UI elements. No data collection.</p>
+    </div>
+
+    <p style="margin-top: 16px;">
+      FinGen does <strong>not</strong> use any analytics SDK, advertising SDK,
+      crash reporting service, or any third-party service that transmits data
+      off your device.
+    </p>
+  </section>
+
+  <!-- 6. No Account Required -->
+  <section>
+    <h2><span class="num">6</span> No Account Required</h2>
+    <p>
+      FinGen does not require you to create an account, sign in, or provide
+      any personal information to use the app. All features are available
+      without registration.
+    </p>
+    <ul>
+      <li>No login or signup required</li>
+      <li>No email address collected</li>
+      <li>No user profiles stored on any server</li>
+      <li>No authentication tokens transmitted</li>
+    </ul>
+  </section>
+
+  <!-- 7. No Advertising -->
+  <section>
+    <h2><span class="num">7</span> No Advertising</h2>
+    <p>
+      FinGen does not display advertisements and does not use any advertising
+      networks or ad tracking SDKs. We do not sell or share your data with
+      advertisers or marketing companies.
+    </p>
+  </section>
+
+  <!-- 8. Children's Privacy -->
+  <section>
+    <h2><span class="num">8</span> Children's Privacy</h2>
+    <p>
+      FinGen is intended for users aged 18 and above. We do not knowingly
+      collect any information from children under 13. If you believe a child
+      has provided information through the app, please contact us and we will
+      take appropriate action.
+    </p>
+  </section>
+
+  <!-- 9. Data Security -->
+  <section>
+    <h2><span class="num">9</span> Data Security</h2>
+    <p>
+      Since all data is stored locally on your device, its security depends
+      on your device's security features (screen lock, encryption, etc.).
+      We recommend:
+    </p>
+    <ul>
+      <li>Keeping your device screen lock enabled</li>
+      <li>Keeping your Android OS updated</li>
+      <li>Not sharing your device with untrusted parties</li>
+    </ul>
+    <p>
+      Uninstalling FinGen from your device will permanently delete all app data.
+      There is no cloud backup — this is by design, for your privacy.
+    </p>
+  </section>
+
+  <!-- 10. Data Deletion -->
+  <section>
+    <h2><span class="num">10</span> Your Right to Delete Data</h2>
+    <p>
+      You have full control over your data at all times:
+    </p>
+    <ul>
+      <li>Delete individual transactions directly within the app</li>
+      <li>Clear all data by uninstalling the app from your device</li>
+      <li>No server-side data means no deletion request needed</li>
+    </ul>
+  </section>
+
+  <!-- 11. Changes -->
+  <section>
+    <h2><span class="num">11</span> Changes to This Policy</h2>
+    <p>
+      We may update this Privacy Policy from time to time. When we do,
+      we will update the "Last Updated" date at the top of this page.
+      Continued use of the app after changes constitutes acceptance
+      of the updated policy.
+    </p>
+    <p>
+      We will notify users of significant changes through a notice
+      in the app or on the Play Store listing.
+    </p>
+  </section>
+
+  <!-- 12. Compliance -->
+  <section>
+    <h2><span class="num">12</span> Legal Compliance</h2>
+    <p>This Privacy Policy is designed to comply with:</p>
+    <ul>
+      <li>Google Play Developer Program Policies</li>
+      <li>India's Digital Personal Data Protection Act (DPDP Act) 2023</li>
+      <li>General Data Protection Regulation (GDPR) principles</li>
+    </ul>
+  </section>
+
+  <!-- 13. Contact -->
+  <section>
+    <h2><span class="num">13</span> Contact Us</h2>
+    <div class="contact-box">
+      <h3>Questions about your privacy?</h3>
+      <p>
+        If you have any questions about this Privacy Policy or how
+        FinGen handles your data, feel free to reach out.
+      </p>
+      <a href="mailto:riddhis.works@gmail.com">riddhis.works@gmail.com</a>
+    </div>
+  </section>
+
+</div>
+
+<footer>
+  <p>FinGen — AI Money Coach &nbsp;·&nbsp; Privacy Policy &nbsp;·&nbsp; Last Updated March 2026</p>
+  <p style="margin-top: 6px;">Developer: Riddhi &nbsp;·&nbsp; Package: com.riddhi.spendary</p>
+</footer>
+
+</body>
+</html>
